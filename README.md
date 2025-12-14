@@ -1,10 +1,10 @@
 # Projet HVAC – Programmation ABT Site
 
 ## Informations générales
-- Cours : Automatisation / HVAC
+- Cours : A302 - HVAC
 - Outil : **ABT Site (Siemens)**
 - Année académique : 2025–2026
-- Binôme A_02 :
+- Binôme 4 :
   - **LFRAH Abdelrahman**
   - **IQBAL Adil**
 - Objectif : Mise à disposition du projet ABT Site et du rapport associé pour consultation
