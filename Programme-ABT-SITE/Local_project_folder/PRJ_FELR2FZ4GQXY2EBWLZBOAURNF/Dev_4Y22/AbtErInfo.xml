@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ABT xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="ERINFO" DocName="AbtErInfo.xml" DocDescription="Engineering Representation Info" />
+    <Created SourceID="ABT" Timestamp="2023-06-03T08:41:47.7550325Z" />
+    <Modified SourceID="ABT" Timestamp="2024-05-27T09:39:06.5979191Z" />
+  </DocHeader>
+  <ErInfo ContentVersion="01.00">
+    <EngineeredSvs>400</EngineeredSvs>
+    <EngineeredSvsMinor>10</EngineeredSvsMinor>
+    <EngineeredAASt>30</EngineeredAASt>
+    <ErFileNameMap>
+      <Entry>
+        <ErName>ABTACCESSCONTROL.DAT</ErName>
+        <S1CodedName Ver="ACSCTL:ODV=01.00;CTV=02.05;">ACSCTL_AccessCtrl_36_3_00000000_v1.xml</S1CodedName>
+      </Entry>
+      <Entry>
+        <ErName>CRTDEV.tar</ErName>
+        <S1CodedName Ver="CRTDEV:ODV=01.00;CTV=01.00;">CRTDEV_CRTDEV_4C_2_00000000_v1.tar</S1CodedName>
+      </Entry>
+      <Entry>
+        <ErName>CRTCA.tar</ErName>
+        <S1CodedName Ver="CRTCA:ODV=01.00;CTV=01.00;">CRTCA_CRTCA_4B_2_0000636F_v1.tar</S1CodedName>
+      </Entry>
+    </ErFileNameMap>
+    <EngineeringContext>
+      <EntityId>a7248263-04b1-49e9-8a17-448fa38f145f</EntityId>
+      <ModelName>PXM50.E</ModelName>
+    </EngineeringContext>
+    <MiscParameters>
+      <Entry>
+        <Key>Siemens.BASys.DomainServices.ErInfoAccess.NSR</Key>
+        <Value>1</Value>
+      </Entry>
+    </MiscParameters>
+    <ExtRefs />
+  </ErInfo>
+</ABT>

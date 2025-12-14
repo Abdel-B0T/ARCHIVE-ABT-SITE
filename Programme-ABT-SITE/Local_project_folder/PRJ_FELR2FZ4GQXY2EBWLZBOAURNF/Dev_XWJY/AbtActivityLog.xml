@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ABT xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="ActivityLog" DocName="AbtActivityLog.xml" DocDescription="ABT activity log file" />
+    <Created SourceID="ABT" Timestamp="2024-05-27T09:06:28.1054446Z" />
+    <Modified SourceID="ABT" Timestamp="2025-11-30T20:58:02.4731217Z" />
+  </DocHeader>
+  <ActivityLog ContentVersion="01.00">
+    <LogEntry ActivityId="8" Timestamp="2024-05-27T09:06:30.0597589Z" User="WIN10-PRO-X64-A\vmware" Machine="WIN10-PRO-X64-A">
+      <Comment>Created</Comment>
+    </LogEntry>
+    <LogEntry ActivityId="1" Timestamp="2024-06-11T07:50:50.0232646Z" User="WIN10-PRO-X64-A\vmware" Machine="WIN10-PRO-X64-A">
+      <Comment>Check function triggers compilation.</Comment>
+    </LogEntry>
+    <LogEntry ActivityId="0" Timestamp="2024-06-11T07:50:50.639229Z" User="WIN10-PRO-X64-A\vmware" Machine="WIN10-PRO-X64-A">
+      <Comment>CFC data modified</Comment>
+    </LogEntry>
+    <LogEntry ActivityId="13" Timestamp="2025-11-30T20:15:23.6987884Z" User="DESKTOP-ABDEL\Abdelrahman" Machine="DESKTOP-ABDEL">
+      <Comment>60.0.3144.2</Comment>
+    </LogEntry>
+    <LogEntry ActivityId="0" Timestamp="2025-11-30T20:58:02.4596804Z" User="DESKTOP-ABDEL\Abdelrahman" Machine="DESKTOP-ABDEL">
+      <Comment />
+    </LogEntry>
+  </ActivityLog>
+</ABT>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ABT xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="ActivityLog" DocName="AbtActivityLog.xml" DocDescription="ABT activity log file" />
+    <Created SourceID="ABT" Timestamp="2024-05-27T09:33:20.5260351Z" />
+    <Modified SourceID="ABT" Timestamp="2024-07-05T08:52:17.7251067Z" />
+  </DocHeader>
+  <ActivityLog ContentVersion="01.00">
+    <LogEntry ActivityId="8" Timestamp="2024-05-27T09:33:21.856777Z" User="WIN10-PRO-X64-A\vmware" Machine="WIN10-PRO-X64-A">
+      <Comment>Created</Comment>
+    </LogEntry>
+    <LogEntry ActivityId="0" Timestamp="2024-05-27T14:16:28.6928496Z" User="WIN10-PRO-X64-A\vmware" Machine="WIN10-PRO-X64-A">
+      <Comment />
+    </LogEntry>
+    <LogEntry ActivityId="0" Timestamp="2024-07-05T08:52:17.7171467Z" User="WIN10-PRO-X64\vmware" Machine="WIN10-PRO-X64">
+      <Comment>Engineering data update</Comment>
+    </LogEntry>
+  </ActivityLog>
+</ABT>

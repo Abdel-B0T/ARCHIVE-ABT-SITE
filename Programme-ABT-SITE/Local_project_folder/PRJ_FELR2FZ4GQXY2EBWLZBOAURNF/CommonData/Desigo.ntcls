@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Desigo notification classes-->
+<BAObjectImporterDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/baimp/" xsi:schemaLocation="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/baimp/ BAObjectImporter.xsd">
+	<DocHeader HeaderVersion="01.00">
+		<DocDesc DocContentType="DesigoNC" DocName="DesigoNotificationClasses" DocDescription="Desigo notification classes"/>
+		<Modified SourceID="ABT" Timestamp="2001-12-17T09:30:47Z"/>
+	</DocHeader>
+	<BAObjectImporterContent ContentVersion="01.00">
+		<BAObjects>
+			<BAObject Type="NotifClass" InstanceNumber="1">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl1Extd" TextRef="TxG_BA_28010.19"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Highest priority notif.(acked., reset)" TextRef="TxG_BA_28011.19"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="1"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="2">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl2Bsc" TextRef="TxG_BA_28010.20"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Highest priority notif.(acknowledge)" TextRef="TxG_BA_28011.20"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="2"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="3">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl3Smp" TextRef="TxG_BA_28010.21"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Highest priority notification" TextRef="TxG_BA_28011.21"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="3"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="1"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="4">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl4Extd" TextRef="TxG_BA_28010.22"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="High priority notif.(acked., reset)" TextRef="TxG_BA_28011.22"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="4"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="6"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="5">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl5Bsc" TextRef="TxG_BA_28010.23"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="High priority notification (acknowledge)" TextRef="TxG_BA_28011.23"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="5"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="6"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="6">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl6Smp" TextRef="TxG_BA_28010.24"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="High priority notification" TextRef="TxG_BA_28011.24"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="6"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="6"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="2"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="7">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl7Extd" TextRef="TxG_BA_28010.25"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Medium priority notif.(acked., reset)" TextRef="TxG_BA_28011.25"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="7"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="7"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="1"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="8">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl8Bsc" TextRef="TxG_BA_28010.26"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Medium priority notif.(acknowledge)" TextRef="TxG_BA_28011.26"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="8"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="7"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="1"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="9">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl9Smp" TextRef="TxG_BA_28010.27"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Medium priority notification" TextRef="TxG_BA_28011.27"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="9"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="3"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="7"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="1"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="10">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl10Extd" TextRef="TxG_BA_28010.28"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Low priority notification (acked, reset)" TextRef="TxG_BA_28011.28"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="10"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="8"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="11">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl11Bsc" TextRef="TxG_BA_28010.29"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Low priority notification (acknowledge)" TextRef="TxG_BA_28011.29"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="11"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="8"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="12">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl12Smp" TextRef="TxG_BA_28010.30"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Low priority notification" TextRef="TxG_BA_28011.30"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="12"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="4"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="8"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="13">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl13Extd" TextRef="TxG_BA_28010.31"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Lowest priority notif.(acked., reset)" TextRef="TxG_BA_28011.31"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="13"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="9"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="14">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl14Bsc" TextRef="TxG_BA_28010.32"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Lowest priority notif.(acknowledge)" TextRef="TxG_BA_28011.32"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="14"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="9"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="15">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl15Smp" TextRef="TxG_BA_28010.33"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Lowest priority notification" TextRef="TxG_BA_28011.33"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="15"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="5"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="9"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="16">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl16Smp" TextRef="TxG_BA_28010.34"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="None priority notification" TextRef="TxG_BA_28011.34"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="16"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="true"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="17">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl17Buf" TextRef="TxG_BA_28010.35"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Buffer ready notification" TextRef="TxG_BA_28011.35"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="17"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="true"/>
+							<Bit Number="1" Value="true"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+			<BAObject Type="NotifClass" InstanceNumber="18">
+				<Properties>
+					<Property ID="PartNam">
+						<StringValue Value="NotifCl18Dev" TextRef="TxG_BA_28010.36"/>
+					</Property>
+					<Property ID="Des">
+						<StringValue Value="Device alert notification" TextRef="TxG_BA_28011.36"/>
+					</Property>
+					<Property ID="NotifCl">
+						<IntegerValue Value="18"/>
+					</Property>
+					<Property ID="Prio">
+						<ArrayValue>
+							<ArrayElement Index="0">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="1">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+							<ArrayElement Index="2">
+								<IntegerValue Value="2"/>
+							</ArrayElement>
+						</ArrayValue>
+					</Property>
+					<Property ID="AckReq">
+						<BitStringValue>
+							<Bit Number="0" Value="false"/>
+							<Bit Number="1" Value="false"/>
+							<Bit Number="2" Value="false"/>
+						</BitStringValue>
+					</Property>
+                    <Property ID="FiltrLvl">
+                        <EnumValue Value="0"/>
+                    </Property>
+				</Properties>
+			</BAObject>
+		</BAObjects>
+	</BAObjectImporterContent>
+</BAObjectImporterDocument>

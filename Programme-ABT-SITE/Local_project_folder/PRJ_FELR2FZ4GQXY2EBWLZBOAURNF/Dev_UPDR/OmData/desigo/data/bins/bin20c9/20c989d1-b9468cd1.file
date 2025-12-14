@@ -1,0 +1,4 @@
+.whiteGauge {
+	background-color: #FFFFFF;
+	opacity: 0.9;
+}

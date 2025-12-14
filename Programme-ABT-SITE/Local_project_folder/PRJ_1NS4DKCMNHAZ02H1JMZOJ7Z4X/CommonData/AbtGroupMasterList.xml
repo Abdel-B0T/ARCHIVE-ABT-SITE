@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CenFunc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/ABT">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="GrpMstLst" DocName="AbtGroupMasterList.xml" DocDescription="ABT Group Master List" />
+    <Created SourceID="ABT" Timestamp="2025-11-16T18:01:22.7566228Z" />
+    <Modified SourceID="ABT" Timestamp="2025-11-23T06:18:16.4770953Z" CalcHashValue="" />
+  </DocHeader>
+  <Content ContentVersion="01.00">
+    <DmEntities>
+      <DmEntity EntityID="\DEV_2VON" Name="AS_01">
+        <Devices>
+          <Device Guid="d527d301-681f-473e-a29e-1d69976eb88f" ImportTimestamp="2025-11-23T06:18:16.4682299" PartName="AS_01" ModelName="PXC4.E16" SVS="400" SVSMinor="14" AAS="30">
+            <CentralFunctions />
+            <GroupMasters />
+          </Device>
+        </Devices>
+      </DmEntity>
+    </DmEntities>
+  </Content>
+</CenFunc>

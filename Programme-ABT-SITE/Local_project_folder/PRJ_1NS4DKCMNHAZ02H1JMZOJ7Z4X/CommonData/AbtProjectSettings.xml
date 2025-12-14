@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ContentVersion="01.00" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <ProjectSettings>
+    <IsBaseProject>true</IsBaseProject>
+    <Modbus />
+    <EngineeringEditor EDoDIsEnabled="true" />
+    <NamingRules UseNamingRulesOptionForNGA="true" ShowApplicationNumber="true" />
+    <IPNetwork HostNamePrefix="AS{2}" UdpPort="47808" DhcpSupport="false" DefaultGateway="0.0.0.0" SubnetMask="255.255.255.0" StartIpAddress="192.168.1.2" EndIpAddress="192.168.1.253" StartHostNameIndex="1" EndHostNameIndex="4194302" LocalBroadcastUdpPort="47874" CertificateAuthority="1" />
+    <MSTPNetwork StartMACAddress="1" EndMACAddress="127" NetworkNumber="1" MaxMasterAddress="127" MaxInfoFrame="10" BaudRate="4" />
+    <BACnet BACnetDescription="Automation station {2}" BACnetNamePrefix="AS_{2}" StartBACnetNameIndex="1" EndBACnetNameIndex="4194302" ApduRetries="3" ApduTimeout="3000" ApduSegmentTimeout="2000" MSTP_Apdu_Length="480" IP_Apdu_Length="1476" MSTP_ApduRetries="3" MSTP_ApduTimeout="10000" MSTP_ApduSegmentTimeout="10000" IP_MaxWind="4" MSTP_MaxWind="1" />
+    <WLAN IsEnabled="true" SSID="0" Password="" Channel="6" />
+    <Cloud EnableBACnetTunnel="true" EnableConnectivity="false" ReConnectDelay="300" RetryAttempts="10" />
+    <SecureConnect SecureConnectNetworkNumber="55189" ConnectTimeout="10" DisconnectTimeout="10" MinReconnectTimeout="30" InitiatingHeartbeatTimeout="30" CertificateAuthority="1" CertificateValidity="60" ExpiryWarningPeriod="90" UdpPortForPrimaryHubs="47808" IPNetworkNumberForPrimaryHubs="1" UdpPortForFailoverHubs="47809" IPNetworkNumberForFailoverHubs="123" />
+    <ObjectNaming ObjectNames="29" EquipmentId="{2}">
+      <Hierarchy Type="Geo">
+        <Node NodeSubType="B" Name="B_{2}" />
+        <Node NodeSubType="Floor" Name="Flr_{2}" />
+        <Node NodeSubType="Area" Name="A_{2}" />
+        <Node NodeSubType="SbArea" Name="SA_{2}" />
+        <Node NodeSubType="Sect" Name="S_{2}" />
+      </Hierarchy>
+      <Hierarchy Type="Fnct">
+        <Node NodeSubType="MainFnct" Name="F_{2}" />
+      </Hierarchy>
+      <Hierarchy>
+        <Node NodeSubType="R" Name="R_{2}" />
+        <Node NodeSubType="RSegm" Name="RSegm_{2}" />
+        <Node NodeSubType="CenFnct" Name="C_{2}" />
+      </Hierarchy>
+    </ObjectNaming>
+    <ParallelWorking UseRelativePathToExportFolder="false" />
+    <ProjectLanguage EngineeringUnit="0" TimeZone="29" ProjectSystemLanguage="en" ReportsLanguage="en" RuntimeLanguages="en" />
+    <IoModules Frequency="1" AIPreferredModule="2" AOPreferredModule="2" BIPreferredModule="0" BOPreferredModule="6" MIPreferredModule="0" MOPreferredModule="6" AMPreferredModule="0" PSPreferredModule="13" />
+    <NStepConfiguration EnableNStepConfiguration="true" />
+  </ProjectSettings>
+</Settings>

@@ -1,0 +1,24 @@
+# header:  SkySpark Log File
+# date:    2024-06-18
+# tz:      Berlin
+# format:  CSV 1.0
+# cols:    time, level, category, msg, errTrace
+15:28:13,info,sys,"### Ready 2.1.15 (folio: 1069 recs, 2sec) (his: 0, 0.626ms) ###",""
+15:28:13,info,baCore,Starting...,""
+15:28:13,info,finstack,Check project status,""
+15:28:13,info,finstack,FIN Service started.,""
+15:28:13,warn,sys,Cannot override ext func: email::emailSend,""
+15:28:13,info,ba,[BaExt] Starting...,""
+15:28:13,err,control,"Ext license fault: Missing feature ""control""",""
+15:28:13,warn,sys,Cannot override ext func: email::emailSend,""
+15:28:13,warn,sys,Cannot override ext func: email::emailSend,""
+15:28:13,warn,sys,Cannot override ext func: email::emailSend,""
+15:28:13,warn,sys,Cannot override ext func: email::emailSend,""
+15:28:13,info,ba,...database already up to date,""
+15:28:14,info,ba,[ensureDefaultSite] Default site record found,""
+15:28:14,info,ba,...starting poller,""
+15:28:14,info,ba,...started,""
+15:31:41,info,sys,Shutting down...,""
+15:31:41,info,baCore,Stopping...,""
+15:31:41,info,ba,Stop requested in NORMAL mode,""
+15:31:41,info,sys,Shutdown.,""

@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ABT xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="SysDevData" DocName="SysDevData.xml" DocDescription="ABT System Device Data" />
+    <Created SourceID="ABT" Timestamp="2024-05-27T14:16:28.6336661Z" />
+    <Modified SourceID="ABT" Timestamp="2024-07-05T08:52:17.6506338Z" />
+  </DocHeader>
+  <SysDev ContentVersion="01.00">
+    <Dat Ikd="1" Brf="80348120" Tme="133646431376442523">
+      <Src>
+        <Tsp Nam="DEV_XWJY\ABTBADATA_2491.PBF" Tme="133613791124523311" />
+      </Src>
+      <Pxd>
+        <Bao Geo="a4ccd8af-4a62-46ea-8de7-822769ab7e44">
+          <Pty Pid="75">
+            <Num Val="33554462" />
+          </Pty>
+          <Pty Pid="79">
+            <Num Val="8" />
+          </Pty>
+          <Pty Pid="77">
+            <Str Val="AS_30" />
+          </Pty>
+          <Pty Pid="28">
+            <Str Val="A_HC-01_4.16_HQ" />
+          </Pty>
+          <Pty Pid="5102">
+            <Num Val="10" />
+          </Pty>
+          <Pty Pid="58">
+            <Str Val="B_01" />
+          </Pty>
+          <Ptx Pid="1">
+            <Str Val="AS_30" />
+          </Ptx>
+        </Bao>
+      </Pxd>
+      <Pxh>
+        <Bao Geo="a4ccd8af-4a62-46ea-8de7-822769ab7e44">
+          <Pty Pid="75">
+            <Num Val="33554462" />
+          </Pty>
+          <Pty Pid="79">
+            <Num Val="8" />
+          </Pty>
+          <Pty Pid="77">
+            <Str Val="AS_30" />
+          </Pty>
+          <Pty Pid="28">
+            <Str Val="A_HC-01_4.16_HQ" />
+          </Pty>
+          <Pty Pid="5102">
+            <Num Val="10" />
+          </Pty>
+          <Pty Pid="58">
+            <Str Val="B_01" />
+          </Pty>
+          <Ptx Pid="1">
+            <Str Val="AS_30" />
+          </Ptx>
+        </Bao>
+        <Bao Int="true" Geo="a4ccd8af-4a62-46ea-8de7-822769ab7e44">
+          <Pty Pid="75">
+            <Num Val="121634817" />
+          </Pty>
+          <Pty Pid="79">
+            <Num Val="29" />
+          </Pty>
+          <Pty Pid="77">
+            <Str Val="B_01'Ahu(30)" />
+          </Pty>
+          <Pty Pid="28">
+            <Str Val="Air handling unit (30)" />
+          </Pty>
+          <Pty Pid="5102">
+            <Num Val="71" />
+          </Pty>
+          <Pty Pid="207">
+            <Str Val="Ahu2303" />
+          </Pty>
+          <Pty Pid="208">
+            <Num Val="1" />
+          </Pty>
+          <Ptx Pid="1">
+            <Str Val="Ahu" />
+          </Ptx>
+        </Bao>
+      </Pxh>
+    </Dat>
+  </SysDev>
+</ABT>

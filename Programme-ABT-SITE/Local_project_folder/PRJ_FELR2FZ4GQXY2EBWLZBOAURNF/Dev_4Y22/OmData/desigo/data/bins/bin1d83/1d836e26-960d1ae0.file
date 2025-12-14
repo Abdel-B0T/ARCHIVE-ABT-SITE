@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+    ***************************************************************************************
+
+    J2 INNOVATIONS INC.
+    Copyright 2013 J2 Innovations Incorporated
+    All Rights Reserved.
+
+    NOTICE: J2 Innovations Inc. permits you to use, modify, and distribute this file
+    in accordance with the terms of the license agreement accompanying it.
+
+    ***************************************************************************************
+
+
+    Provided are the styles and default color/theme properties for the whole
+    FIN | Stack™ application software.
+
+    To update the styles/colors in the application, just update the values with the updated
+    values before the application start.
+    Keep in mind that the new colors/styles will NOT take effect UNTIL application RESTART.
+
+
+    *******************
+    *     IMPORTANT   *
+    *******************
+
+    So that the default colors and theme is not lost, please make a copy of this file and then
+    update the values. Or comment out the default line and insert a new one, so that you can
+    come back to the original state.
+
+    For any reason, if the file gets corrupted, please email us at support@j2inn.com to get a
+    copy of the original style-sheet.
+
+-->
+
+<theme>
+
+    <styles>
+
+        <!-- Applies to the whole application -->
+        <selector name="global">
+            <style name="fontSize" value="12" dataType="int"/>
+            <style name="color" value="#373737" dataType="color"/> <!-- make sure this style is same as the app_textColor prop -->
+            <style name="focusAlpha" value="0.1" dataType="number"/>
+            <style name="focusColor" value="#dfdfdf" dataType="color"/>
+            <style name="modalTransparency" value="0.3" dataType="number"/>
+            <style name="modalTransparencyDuration" value="300" dataType="int"/>
+            <style name="focusedTextSelectionColor" value="#ff71acc9" dataType="color"/>
+        </selector>
+
+
+        <!--<selector name="spark.components.Label">
+            <style name="color" value="#373737" dataType="color"/> &lt;!&ndash; This should match app_textColor &ndash;&gt;
+        </selector>
+
+        <selector name="spark.components.Label" styleName="rightPanel">
+            <style name="color" value="#000000" dataType="color"/> &lt;!&ndash; This should match the rp_textColor &ndash;&gt;
+        </selector>-->
+
+        <!-- The application background color -->
+        <selector name="spark.components.Application">
+            <style name="backgroundColor" value="#f0f0f0" dataType="color"/>  <!-- This style needs to match the app_bgColor prop -->
+        </selector>
+
+        <!-- Styles for the application wide tooltip -->
+        <selector name="mx.controls.ToolTip">
+            <style name="fontWeight" value="normal" dataType="string"/>
+            <style name="fontStyle" value="italic" dataType="string"/>
+            <style name="fontSize" value="14" dataType="int"/>
+            <style name="backgroundColor" value="#ffffff" dataType="color"/>
+            <style name="borderColor" value="#a0a0a0" dataType="color"/>
+            <style name="borderStyle" value="solid" dataType="string"/>
+            <style name="paddingRight" value="7" dataType="int"/>
+            <style name="paddingLeft" value="7" dataType="int"/>
+            <style name="paddingTop" value="5" dataType="int"/>
+            <style name="paddingBottom" value="5" dataType="int"/>
+        </selector>
+
+        <!-- DataGrid -->
+        <selector name="spark.components.DataGrid">
+            <style name="borderVisible" value="false" dataType="bool"/>
+            <style name="alternatingRowColors" value="#f0f0f0, #e3e3e3" dataType="array" arrayElementType="color"/>
+            <style name="contentBackgroundColor" value="#f0f0f0" dataType="color"/>
+            <style name="selectionColor" value="#ff71acc9" dataType="color"/>
+            <style name="symbolColor" value="#373737" dataType="color"/>
+        </selector>
+
+        <!-- ProgressBar -->
+        <selector name="mx.controls.ProgressBar">
+            <style name="trackColors" value="#e0e0e0, #dcdcdc" dataType="array" arrayElementType="color"/>
+        </selector>
+
+        <selector name="spark.components.Button">
+            <style name="cornerRadius" value="2" dataType="int"/>
+        </selector>
+
+        <!--
+        Stylized components
+        -->
+
+        <!-- Minimal theme Button -->
+        <selector name="spark.components.Button" styleName="minimalTheme">
+            <style name="chromeColor" value="#e0e0e0" dataType="color"/>
+        </selector>
+
+        <!-- Minimal Button with no border -->
+        <selector name="spark.components.Button" styleName="minimalNoBorder">
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/>
+        </selector>
+
+        <!-- The blue color header label -->
+        <selector name="spark.components.Label" styleName="blueHeader">
+            <style name="fontSize" value="18" dataType="int"/>
+            <style name="color" value="#3489b2" dataType="color"/> <!-- Make sure this style matches the app_themeColor prop -->
+        </selector>
+
+        <!-- The colors for right panel components -->
+        <selector name="" styleName="rightPanel">
+            <style name="color" value="#51768d" dataType="color"/> <!-- Make sure this style matches the rp_textColor prop -->
+            <style name="focusAlpha" value="0.2" dataType="number"/>
+            <style name="focusColor" value="#a1c2d6" dataType="color"/>
+        </selector>
+
+        <selector name="spark.components.Button" styleName="clearBarLeft">
+            <style name="color" value="#1e1e1e" dataType="color"/>
+        </selector>
+
+        <selector name="spark.components.Button" styleName="clearBarRight">
+            <style name="color" value="#1e1e1e" dataType="color"/>
+        </selector>
+
+        <selector name="spark.components.ToggleButton" styleName="snapShotStyle">
+            <style name="chromeColor" value="#3489B2" dataType="color"/> <!-- This style should match the app_themeColor -->
+        </selector>
+
+        <selector name="spark.components.Button" styleName="roundIconType">
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/> <!-- Match this to the app_accentColor -->
+        </selector>
+
+        <selector name="j2inn.finstack.ui.controls.popup.JPopupButton,j2inn.fin.ui.controls.popup.JPopupButton">
+            <style name="cornerRadius" value="4" dataType="int"/>
+            <style name="backgroundVisible" value="true" dataType="bool"/>
+            <style name="chromeColor" value="#e0e0e0" dataType="color"/>
+            <style name="bgOverAndDownColors" value="#a0a0a0, #3489B2" dataType="array" arrayElementType="color"/>
+            <style name="symbolColors" value="#c0c0c0, #e0e0e0, #e0e0e0" dataType="array" arrayElementType="color"/>
+            <style name="iconColors" value="#e0e0e0, #e0e0e0, #e0e0e0" dataType="array" arrayElementType="color"/>
+            <style name="backgroundShapeType" value="default" dataType="string"/>
+            <style name="hideSymbol" value="false" dataType="bool"/>
+            <style name="iconSize" value="16" dataType="int"/>
+        </selector>
+
+        <selector name="j2inn.finstack.ui.controls.popup.JPopupButton,j2inn.fin.ui.controls.popup.JPopupButton" styleName="roundType">
+            <style name="backgroundVisible" value="true" dataType="bool"/>
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/>
+            <style name="bgOverAndDownColors" value="#a0a0a0, #3489B2" dataType="array" arrayElementType="color"/>
+            <style name="iconColors" value="#373737, #373737, #d0d0d0" dataType="array" arrayElementType="color"/>
+            <style name="backgroundShapeType" value="round" dataType="string"/>
+            <style name="hideSymbol" value="true" dataType="bool"/>
+            <style name="iconSize" value="12" dataType="int"/>
+        </selector>
+
+        <selector name="j2inn.finstack.ui.controls.popup.JPopupButton,j2inn.fin.ui.controls.popup.JPopupButton" styleName="squareType">
+            <style name="backgroundVisible" value="true" dataType="bool"/>
+            <style name="cornerRadius" value="4" dataType="int"/>
+            <style name="chromeColor" value="#606060" dataType="color"/>
+            <style name="bgOverAndDownColors" value="#404040, #1e1e1e" dataType="array" arrayElementType="color"/>
+            <style name="symbolColors" value="#c0c0c0, #e0e0e0, #e0e0e0" dataType="array" arrayElementType="color"/>
+            <style name="iconColors" value="#e0e0e0, #e0e0e0, #e0e0e0" dataType="array" arrayElementType="color"/>
+            <style name="backgroundShapeType" value="default" dataType="string"/>
+            <style name="hideSymbol" value="true" dataType="bool"/>
+            <style name="iconSize" value="12" dataType="int"/>
+        </selector>
+
+        <selector name="j2inn.finstack.ui.controls.popup.JPopupButton,j2inn.fin.ui.controls.popup.JPopupButton" styleName="squareTypeRP">
+            <style name="backgroundVisible" value="true" dataType="bool"/>
+            <style name="cornerRadius" value="4" dataType="int"/>
+            <style name="chromeColor" value="#7DA2B9" dataType="color"/> <!-- match this to the rp_objPropBtnBGColors[0] -->
+            <style name="bgOverAndDownColors" value="#A1C2D6, #24526e" dataType="array" arrayElementType="color"/> <!-- match these to the rp_objPropBtnBGColors[1] and rp_objPropBtnBGColors[2]  -->
+            <style name="symbolColors" value="#24526e, #51768d, #ffffff" dataType="array" arrayElementType="color"/> <!-- match these to the rp_objPropBtnShapeColors array values -->
+            <style name="iconColors" value="#24526e, #51768d, #ffffff" dataType="array" arrayElementType="color"/> <!-- match these to the rp_objPropBtnShapeColors array values -->
+            <style name="backgroundShapeType" value="default" dataType="string"/>
+            <style name="hideSymbol" value="true" dataType="bool"/>
+            <style name="iconSize" value="12" dataType="int"/>
+        </selector>
+
+        <selector name="j2inn.finstack.ui.controls.popup.JPopupButton,j2inn.fin.ui.controls.popup.JPopupButton" styleName="roundTypeRP">
+            <style name="backgroundVisible" value="true" dataType="bool"/>
+            <style name="chromeColor" value="#7da2b9" dataType="color"/> <!-- match this to the rp_objPropBtnBGColors[0] -->
+            <style name="bgOverAndDownColors" value="#a1c2d6, #24526e" dataType="array" arrayElementType="color"/> <!-- match these to the rp_objPropBtnBGColors[1] and rp_objPropBtnBGColors[2]  -->
+            <style name="iconColors" value="#24526e, #51768d, #ffffff" dataType="array" arrayElementType="color"/> <!-- match these to the rp_objPropBtnShapeColors array values -->
+            <style name="backgroundShapeType" value="round" dataType="string"/>
+            <style name="hideSymbol" value="true" dataType="bool"/>
+            <style name="iconSize" value="12" dataType="int"/>
+        </selector>
+
+        <!-- Search Control -->
+        <selector name="j2inn.fin.integration.data.ui.controls.SearchControl">
+            <style name="shadowAlpha" value="0.5" dataType="number"/>
+            <style name="shadowBlurX" value="4" dataType="int"/>
+            <style name="shadowBlurY" value="4" dataType="int"/>
+            <style name="shadowColor" value="#000000" dataType="color"/>
+            <style name="iconColor" value="#e0e0e0" dataType="color"/>
+            <style name="clearBtnBGColors" value="#808080, #c0c0c0, #ffffff" dataType="array" arrayElementType="color"/>
+            <style name="clearBtnShapeColors" value="#333333, #333333, #333333" dataType="array" arrayElementType="color"/>
+            <style name="contentBackgroundColor" value="#2b2b2b" dataType="color"/>
+        </selector>
+
+        <!-- The Bubble Button -->
+        <selector name="j2inn.yardhouse.UI.controls.btns.BubbleButton">
+            <style name="backgroundColors" value="#2b2b2b, #404040, #1e1e1e" dataType="array" arrayElementType="color"/>
+            <style name="useIconFilter" value="false" dataType="bool"/>
+            <style name="infoTextColor" value="##cccccc" dataType="color"/>
+            <style name="color" value="#3489B2" dataType="color"/> <!-- For best results, match this with app_themeColor prop -->
+            <style name="fontSize" value="10" dataType="int"/>
+        </selector>
+
+        <!-- StringEditor -->
+        <selector name="j2inn.fin.integration.data.ui.controls.StringEditor">
+            <style name="textAlign" value="start" dataType="string"/>
+        </selector>
+
+        <!-- The callout -->
+        <selector name="j2inn.stack.UI.controls.callout.JCallout">
+            <style name="contentBGColor" value="#f0f0f0" dataType="color"/>
+            <style name="highlightColor" value="#ffffff" dataType="color"/>
+        </selector>
+
+        <!-- The Callot btn -->
+        <selector name="j2inn.yardhouse.UI.controls.btns.CalloutButton">
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/> <!-- For best results, match this to the app_accentColor -->
+            <style name="accentColor" value="#373737" dataType="color"/> <!-- Match this to app_textColor -->
+        </selector>
+
+        <!-- The CalloutBtn rightPanel type -->
+        <selector name="j2inn.yardhouse.UI.controls.btns.CalloutButton" styleName="rightPanel">
+            <style name="chromeColor" value="#7da2b9" dataType="color"/> <!-- Better results, match this to rp_objPropBtnBGColors[0] -->
+        </selector>
+
+
+        <selector name="j2inn.yardhouse.UI.controls.btns.RecordInfoButton">
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/>
+        </selector>
+
+        <!-- for all dark themed components -->
+        <selector name="" styleName="dark">
+            <style name="color" value="#373737" dataType="color"/> <!-- Should match with app_textColor -->
+        </selector>
+
+        <selector name="spark.components.TextInput" styleName="dark">
+            <style name="color" value="#373737" dataType="color"/> <!-- Should match with app_textColor -->
+        </selector>
+
+        <selector name="j2inn.yardhouse.applications.control.ui.controls.OperandSelector">
+            <style name="chromeColor" value="#e0e0e0" dataType="color"/>
+        </selector>
+
+        <selector name="j2inn.yardhouse.applications.control.ui.controls.DurationSelector">
+            <style name="chromeColor" value="#e0e0e0" dataType="color"/>
+            <style name="cornerRadius" value="2" dataType="int"/>
+        </selector>
+
+        <selector name="j2inn.fin.integration.data.ui.controls.DataOperationButton">
+            <style name="chromeColor" value="#d0d0d0" dataType="color"/> <!-- Match this one with the accent color -->
+        </selector>
+
+        <selector name="spark.components.Button" styleName="redButton">
+            <style name="color" value="#e0e0e0" dataType="color"/>
+        </selector>
+
+        <selector name="j2inn.fin.toolTip.FINToolTip">
+            <style name="fontWeight" value="normal" dataType="string"/>
+            <style name="fontStyle" value="italic" dataType="string"/>
+            <style name="fontSize" value="14" dataType="int"/>
+            <style name="backgroundColor" value="#ffffff" dataType="color"/>
+            <style name="borderColor" value="#a0a0a0" dataType="color"/>
+            <style name="borderStyle" value="solid" dataType="string"/>
+        </selector>
+
+    </styles>
+
+    <properties>
+
+        <!--    Application Core  -->
+        <property name="app_bgColor" value="#f0f0f0" dataType="color"/>
+        <property name="app_accentColor" value="#e0e0e0" dataType="color"/>
+        <property name="app_themeColor" value="#3489B2" dataType="color"/>
+        <property name="app_ruleColor" value="#a0a0a0" dataType="color"/>
+        <property name="app_bgColorAlt" value="#e0e0e0" dataType="color"/>
+        <property name="app_bgColorAlt2" value="#fafafa" dataType="color"/>
+
+        <!--    App text color  -->
+        <property name="app_textColor" value="#373737" dataType="color"/>
+
+        <!--    App UI components Moat & border details  -->
+        <property name="app_uiElementsBorderColor" value="#a7a7a7" dataType="color"/>
+        <property name="app_uiElementsMoatColor" value="#e0e0e0" dataType="color"/>
+
+        <!-- Header Seperators Colors -->
+        <property name="headerSep_Colors" value="#b0b0b0, #e0e0e0" dataType="array" arrayElementType="color"/>
+        <property name="headerSep_Alphas" value="1.0, 1.0" dataType="array" arrayElementType="number"/>
+
+        <!--    H/V Seperators  -->
+        <property name="sep_Colors" value="#c0c0c0, #ffffff" dataType="array" arrayElementType="color"/>
+        <property name="sep_Alphas" value="1.0, 1.0" dataType="array" arrayElementType="number"/>
+
+        <!--    The — data not found — label colors etc  -->
+        <property name="noDataLabel_textColor" value="#b0b0b0" dataType="color"/>
+        <property name="noDataLabel_shadowColor" value="#ffffff" dataType="color"/>
+        <property name="noDataLabel_shadowAlpha" value="1.0" dataType="number"/>
+        <property name="noDataLabel_shadowAngle" value="90" dataType="int"/>
+
+        <!--    scroller track  -->
+        <property name="scrollerTrackHighLiteColor" value="#ffffff" dataType="color"/>
+        <property name="scrollerTrackFillColor" value="#cdcdcd" dataType="color"/>
+        <property name="scrollerTrackShadowColor" value="#000000" dataType="color"/>
+        <property name="scrollerTrackShadowAlpha" value="0.2" dataType="number"/>
+        <property name="scrollerTrackShadowBlurX" value="3" dataType="int"/>
+        <property name="scrollerTrackShadowBlurY" value="3" dataType="int"/>
+
+        <!--    scroller thumb  -->
+        <property name="scrollerThumbHighLiteUpColor" value="#ffffff" dataType="color"/>
+        <property name="scrollerThumbHighLiteOverColor" value="#ffffff" dataType="color"/>
+        <property name="scrollerThumbFillUpColor" value="#ededed" dataType="color"/>
+        <property name="scrollerThumbFillOverColor" value="#dadada" dataType="color"/>
+        <property name="scrollerThumbShadowColor" value="#000000" dataType="color"/>
+        <property name="scrollerThumbShadowAlpha" value="0.60" dataType="number"/>
+        <property name="scrollerThumbShadowBlurX" value="2" dataType="int"/>
+        <property name="scrollerThumbShadowBlurY" value="2" dataType="int"/>
+
+        <!--    TextInput  -->
+        <property name="textInputCornerRadius" value="2" dataType="int"/>
+        <property name="textInputShadowAlpha" value="0.20" dataType="number"/>
+        <property name="textInputShadowBlurX" value="2" dataType="int"/>
+        <property name="textInputShadowBlurY" value="2" dataType="int"/>
+
+        <!--    Button  -->
+        <property name="buttonMoatVisible" value="false" dataType="bool"/>
+        <property name="buttonHighLiteUpColor" value="#dfdfdf" dataType="color"/>
+        <property name="buttonHighLiteOverColor" value="#efefef" dataType="color"/>
+        <property name="buttonHighLiteDownColor" value="#b0b0b0" dataType="color"/>
+        <property name="buttonFillUpColor" value="#d4d4d4" dataType="color"/>
+        <property name="buttonFillOverColor" value="#e0e0e0" dataType="color"/>
+        <property name="buttonFillDownColor" value="#b0b0b0" dataType="color"/>
+        <property name="buttonOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="buttonOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="buttonShadowColor" value="#000000" dataType="color"/>
+        <property name="buttonShadowAlpha" value="0.80" dataType="number"/>
+        <property name="buttonShadowBlurX" value="2" dataType="int"/>
+        <property name="buttonShadowBlurY" value="2" dataType="int"/>
+
+        <!--    drop down list  -->
+        <property name="dropDownListPopupBGColor" value="#e0e0e0" dataType="color"/>
+
+        <!--    drop down list scroller track  -->
+        <property name="ddListScrollerTrackHighLiteColor" value="#ff71acc9" dataType="color"/>
+        <property name="ddListScrollerTrackFillColor" value="#ff3489B2" dataType="color"/>
+        <property name="ddListScrollerTrackShadowColor" value="#000000" dataType="color"/>
+        <property name="ddListScrollerTrackShadowAlpha" value="0.30" dataType="number"/>
+        <property name="ddListScrollerTrackShadowBlurX" value="3" dataType="int"/>
+        <property name="ddListScrollerTrackShadowBlurY" value="3" dataType="int"/>
+
+        <!--    drop down list scroller thumb  -->
+        <property name="ddListScrollerThumbHighLiteUpColor" value="#ff9cc5d9" dataType="color"/>
+        <property name="ddListScrollerThumbHighLiteOverColor" value="#ff71acc9" dataType="color"/>
+
+        <property name="ddListScrollerThumbFillUpColor" value="#ff3489B2" dataType="color"/>
+        <property name="ddListScrollerThumbFillOverColor" value="#ff9cc5d9" dataType="color"/>
+        <property name="ddListScrollerThumbShadowColor" value="#000000" dataType="color"/>
+        <property name="ddListScrollerThumbShadowAlpha" value="0.60" dataType="number"/>
+        <property name="ddListScrollerThumbShadowBlurX" value="2" dataType="int"/>
+        <property name="ddListScrollerThumbShadowBlurY" value="2" dataType="int"/>
+
+        <!--    drop down list and combobox renderer  -->
+        <property name="comboxBoxRendererBGOverColor" value="#ff9cc5d9" dataType="color"/>
+        <property name="comboxBoxRendererBGSelectedColor" value="#ff3489B2" dataType="color"/>
+        <property name="comboBoxRendererTextUpColor" value="#373737" dataType="color"/>
+        <property name="comboBoxRendererTextOverColor" value="#ffffff" dataType="color"/>
+        <property name="comboBoxRendererTextSelectedColor" value="#ffffff" dataType="color"/>
+
+        <!--    radio button  -->
+        <property name="radioButtonBorderUpColor" value="#ededed" dataType="color"/>
+        <property name="radioButtonBorderOverColor" value="#fafafa" dataType="color"/>
+        <property name="radioButtonBorderSelectedColor" value="#ededed" dataType="color"/>
+        <property name="radioButtonSelectionColor" value="#373737" dataType="color"/>
+        <property name="radioButtonShadowColor" value="#606060" dataType="color"/>
+        <property name="radioButtonBlurs" value="3" dataType="int"/>
+        <property name="radioButtonShadowAlpha" value="0.8" dataType="number"/>
+
+        <!--    title window / pop-up  -->
+        <property name="popUpCornerRadius" value="2" dataType="int"/>
+        <property name="popUpBackgroundColor" value="#f0f0f0" dataType="color"/>
+        <property name="popUpOuterBorderColor" value="#000000" dataType="color"/>
+        <property name="popUpOuterBorderAlpha" value="0.0" dataType="number"/>
+        <property name="popUpInnerBorderColor" value="#ffffff" dataType="color"/>
+        <property name="popUpInnerBorderAlpha" value="0.0" dataType="number"/>
+        <property name="titleWindowCloseBtnBGColors" value="#a0a0a0, #ffffff, #3489B2" dataType="array" arrayElementType="color"/>
+        <property name="titleWindowCloseBtnShapeColors" value="#e0e0e0, #373737, #000000" dataType="array" arrayElementType="color"/>
+
+        <!--    H/V Sliders  -->
+        <property name="sliderTrackInsetAlpha" value="0.3" dataType="number" /> <!-- is the little top shadow in th etrack, black in color so control the alpha -->
+        <property name="sliderTrackFillColors" value="#d0d0d0, #dcdcdc" dataType="array" arrayElementType="color"/>
+        <property name="sliderThumbFillColors" value="#ececec, #d0d0d0" dataType="array" arrayElementType="color"/>
+        <property name="sliderThumbFillOverColors" value="#fafafa, #dfdfdf" dataType="array" arrayElementType="color"/>
+
+        <!--    progress bar  -->
+        <property name="progressBarTrackBorderColor" value="#a0a0a0" dataType="color"/>
+        <property name="progressBarTrackMoatColor" value="#000000" dataType="color"/>
+        <property name="progressBarTrackMoatVisible" value="false" dataType="bool"/>
+        <property name="progressBarTopColor" value="#ff71acc9" dataType="color"/>
+        <property name="progressBarBottomColor" value="#ff3489B2" dataType="color"/>
+        <property name="progressBarTopINColor" value="#ff9cc5d9" dataType="color"/>
+        <property name="progressBarBottomINColor" value="#ffb2e1f4" dataType="color"/>
+
+        <!--    Button bar / default grey  -->
+        <property name="bBar_subtleShadowColor" value="#ffffff" dataType="color"/>
+        <property name="bBar_bgColor" value="#dadada" dataType="color"/>
+        <property name="bBar_shadowColor" value="#000000" dataType="color"/>
+        <property name="bBar_shadowBlurX" value="3" dataType="int"/>
+        <property name="bBar_shadowBlurY" value="3" dataType="int"/>
+        <property name="bBar_shadowAlpha" value="0.40" dataType="number"/>
+        <property name="bBar_patternAlpha" value="0.10" dataType="number"/>
+        <property name="bBar_selectionHLColor" value="#d0d0d0" dataType="color"/>
+        <property name="bBar_selectionFillColor" value="#acacac" dataType="color"/>
+        <property name="bBar_selectionOverlayAlpha" value="0.25" dataType="number"/>
+        <property name="bBar_selectionOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+
+        <!-- For now a common style props b/w all the bBars -->
+        <property name="bBar_normalTextColor" value="#a0a0a0" dataType="color"/>
+        <property name="bBar_normalTextShadowAlpha" value="1.0" dataType="number"/>
+        <property name="bBar_normalTextShadowColor" value="#ffffff" dataType="color"/>
+        <property name="bBar_normalTextShadowAngle" value="90" dataType="int"/>
+        <property name="bBar_selTextColor" value="#ffffff" dataType="color"/>
+        <property name="bBar_selTextShadowAlpha" value="0.50" dataType="number"/>
+        <property name="bBar_selTextShadowColor" value="#000000" dataType="color"/>
+        <property name="bBar_selTextShadowAngle" value="270" dataType="int"/>
+
+        <!--    Drop down open btn alt.  -->
+        <property name="ddAlt_cornerRadius" value="4" dataType="number"/>
+        <property name="ddAlt_subtleShadowColor" value="#ffffff" dataType="color"/>
+        <property name="ddAlt_borderColor" value="#a0a0a0" dataType="color"/>
+        <property name="ddAlt_HLUpColor" value="#ffffff" dataType="color"/>
+        <property name="ddAlt_HLOverColor" value="#ffffff" dataType="color"/>
+        <property name="ddAlt_HLDownColor" value="#c0c0c0" dataType="color"/>
+        <property name="ddAlt_FillUpColor" value="#dadada" dataType="color"/>
+        <property name="ddAlt_FillOverColor" value="#e0e0e0" dataType="color"/>
+        <property name="ddAlt_FillDownColor" value="#c0c0c0" dataType="color"/>
+        <property name="ddAlt_overlayAlpha" value="0.25" dataType="number"/>
+        <property name="ddAlt_overlay1Color" value="#ffffff" dataType="color"/>
+        <property name="ddAlt_overlay2Color" value="#a0a0a0" dataType="color"/>
+
+        <!--    DataGrid  -->
+        <property name="dataGrid_headerSepColor1" value="#dadada" dataType="color"/>
+        <property name="dataGrid_headerSepColor2" value="#ffffff" dataType="color"/>
+        <property name="dataGrid_headerHLColor" value="#ffffff" dataType="color"/>
+        <property name="dataGrid_headerOverlay1" value="#f0f0f0" dataType="color"/>
+        <property name="dataGrid_headerOverlay2" value="#ececec" dataType="color"/>
+        <property name="dataGrid_headerTextColor" value="#505050" dataType="color"/>
+        <property name="dataGrid_headerFontWeight" value="normal" dataType="str"/>
+        <property name="dataGrid_headerTxtShadowAlpha" value="1.0" dataType="number"/>
+        <property name="dataGrid_headerTxtShadowAngle" value="90" dataType="int"/>
+        <property name="dataGrid_headerTxtShadowColor" value="#ffffff" dataType="color"/>
+        <property name="dataGrid_headerUnderlineColor" value="#d0d0d0" dataType="color"/>
+
+
+
+        <!--        **  STYLIZED COMPONENTS  **  -->
+
+
+        <!--    the header obj shadow details  -->
+        <property name="objPropHeaderTextShadowColor" value="#ffffff" dataType="color"/>
+        <property name="objPropHeaderTextShadowAlpha" value="1.0" dataType="number"/>
+        <property name="objPropHeaderTextShadowAngle" value="90" dataType="int"/>
+
+        <!--    DisplayStateButton colors  -->
+        <property name="objPropBtnBGColors" value="#d0d0d0, #c0c0c0, #3489B2" dataType="array" arrayElementType="color"/>
+        <property name="objPropBtnShapeColors" value="#373737, #ffffff, #373737" dataType="array" arrayElementType="color"/>
+
+        <!--    blue/emp button  -->
+        <property name="blueBtnHighLiteUpColor" value="#ff9cc5d9" dataType="color"/>
+        <property name="blueBtnHighLiteOverColor" value="#ff71acc9" dataType="color"/>
+        <property name="blueBtnHighLiteDownColor" value="#ff71acc9" dataType="color"/>
+        <property name="blueBtnFillUpColor" value="#3489B2" dataType="color"/>
+        <property name="blueBtnFillOverColor" value="#ff71acc9" dataType="color"/>
+        <property name="blueBtnFillDownColor" value="#ff3489B2" dataType="color"/>
+        <property name="blueBtnOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="blueBtnOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="blueBtnShadowColor" value="#000000" dataType="color"/>
+        <property name="blueBtnShadowAlpha" value="0.80" dataType="number"/>
+        <property name="blueBtnShadowBlurX" value="2" dataType="int"/>
+        <property name="blueBtnShadowBlurY" value="2" dataType="int"/>
+
+        <!--    red/alert button  -->
+        <property name="redBtnHighLiteUpColor" value="#D94C4C" dataType="color"/>
+        <property name="redBtnHighLiteOverColor" value="#F55F5F" dataType="color"/>
+        <property name="redBtnHighLiteDownColor" value="#9E3030" dataType="color"/>
+        <property name="redBtnFillUpColor" value="#B83838" dataType="color"/>
+        <property name="redBtnFillOverColor" value="#E54646" dataType="color"/>
+        <property name="redBtnFillDownColor" value="#9E3030" dataType="color"/>
+        <property name="redBtnOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="redBtnOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="redBtnShadowColor" value="#000000" dataType="color"/>
+        <property name="redBtnShadowAlpha" value="0.40" dataType="number"/>
+        <property name="redBtnShadowBlurX" value="2" dataType="int"/>
+        <property name="redBtnShadowBlurY" value="2" dataType="int"/>
+
+
+        <!-- impact/big button -->
+        <property name="impBtn_subtleShadowColor" value="#ffffff" dataType="color"/>
+        <property name="impBtn_borderColor" value="#cecece" dataType="color"/>
+        <property name="impBtn_hlUpColor" value="#efefef" dataType="color"/>
+        <property name="impBtn_hlOverColor" value="#f5f5f5" dataType="color"/>
+        <property name="impBtn_fillUpColor" value="#dfdfdf" dataType="color"/>
+        <property name="impBtn_fillOverColor" value="#e5e5e5" dataType="color"/>
+        <property name="impBtn_fillDownColor" value="#dadada" dataType="color"/>
+        <property name="impBtn_overlayColors" value="#ffffff, #a0a0a0" dataType="array" arrayElementType="color"/>
+        <property name="impBtn_textColors" value="#808080, #808080, #707070" dataType="array" arrayElementType="color"/>
+        <property name="impBtn_textShadowColor" value="#ffffff" dataType="color"/>
+        <property name="impBtn_textShadowAlpha" value="0.80" dataType="number"/>
+        <property name="impBtn_textShadowAngle" value="90" dataType="int"/>
+
+
+        <!--    round type button  -->
+        <property name="roundTypeSubtleShadowColor" value="#ffffff" dataType="color"/>
+        <property name="roundTypeBorderColor" value="#9e9e9e" dataType="color"/>
+        <property name="roundTypeHL_upColor" value="#dfdfdf" dataType="color"/>
+        <property name="roundTypeHL_overColor" value="#efefef" dataType="color"/>
+        <property name="roundTypeHL_downColor" value="#b0b0b0" dataType="color"/>
+        <property name="roundTypeFill_upColor" value="#d4d4d4" dataType="color"/>
+        <property name="roundTypeFill_overColor" value="#e0e0e0" dataType="color"/>
+        <property name="roundTypeFill_downColor" value="#b0b0b0" dataType="color"/>
+        <property name="roundTypeOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="roundTypeOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="roundTypeIconColor" value="#373737" dataType="color"/>
+
+        <!--    Button round type Dark  -->
+        <property name="roundDarkSubtleShadowColor" value="#e0e0e0" dataType="color"/>
+        <property name="roundDarkBorderColor" value="#808080" dataType="color"/>
+        <property name="roundDarkHL_upColor" value="#b0b0b0" dataType="color"/>
+        <property name="roundDarkHL_overColor" value="#c0c0c0" dataType="color"/>
+        <property name="roundDarkHL_downColor" value="#aaaaaa" dataType="color"/>
+        <property name="roundDarkFill_upColor" value="#a0a0a0" dataType="color"/>
+        <property name="roundDarkFill_overColor" value="#b0b0b0" dataType="color"/>
+        <property name="roundDarkFill_downColor" value="#aaaaaa" dataType="color"/>
+        <property name="roundDarkOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="roundDarkOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+
+        <!--    button bar blue  -->
+        <property name="bbBlue_subtleShadowColor" value="#ffffff" dataType="color"/>
+        <property name="bbBlue_bgColor" value="#dadada" dataType="color"/>
+        <property name="bbBlue_shadowColor" value="#000000" dataType="color"/>
+        <property name="bbBlue_shadowBlurX" value="3" dataType="int"/>
+        <property name="bbBlue_shadowBlurY" value="3" dataType="int"/>
+        <property name="bbBlue_shadowAlpha" value="0.40" dataType="number"/>
+        <property name="bbBlue_patternAlpha" value="0.10" dataType="number"/>
+        <property name="bbBlue_selectionHLColor" value="#ff71acc9" dataType="color"/>
+        <property name="bbBlue_selectionFillColor" value="#3489B2" dataType="color"/>
+        <property name="bbBlue_selectionOverlayAlpha" value="0.25" dataType="number"/>
+        <property name="bbBlue_selectionOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+
+        <!--    Boolean Button Bar True Btn  -->
+        <property name="bbBool_onBtnHLColor" value="#78C278" dataType="color"/>
+        <property name="bbBool_onBtnFillColor" value="#4DA14D" dataType="color"/>
+        <property name="bbBool_onBtnOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="bbBool_onBtnOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+
+
+        <!-- Photo Frame -->
+        <property name="photoFrame_bgColor" value="#d0d0d0" dataType="color"/>
+        <property name="photoFrame_ringColor" value="#f0f0f0" dataType="color"/>
+        <property name="photoFrame_shadowAlpha" value="0.3" dataType="number"/>
+        <property name="photoFrame_shadowBlur" value="4" dataType="int"/>
+
+
+        <!-- The Chart Properties -->
+        <property name="chartGridColor" value="#707070" dataType="color"/>
+        <property name="chartGridAlpha" value="0.5" dataType="number"/>
+        <property name="categoryAxisFillAlpha" value="0.3" dataType="number"/>
+
+
+        <!-- The Banner Colors -->
+        <property name="bannerInfoColor" value="#95DBE3" dataType="color"/>
+        <property name="bannerWarnColor" value="#F2E288" dataType="color"/>
+        <property name="bannerErrorColor" value="#F2AAAA" dataType="color"/>
+
+
+
+        <!--    Item Renderers  -->
+
+
+
+        <!--    App launch Renderers  -->
+        <property name="appLaunchIRShadowColor" value="#000000" dataType="color"/>
+        <property name="appLaunchIRShadowBlurX" value="0" dataType="int"/>
+        <property name="appLaunchIRShadowBlurY" value="0" dataType="int"/>
+        <property name="appLaunchIRSelectedColor" value="#ffffff" dataType="color"/>
+
+        <!--    Tag Renderers  -->
+        <property name="tagRen_cornerRadius" value="2" dataType="int"/>
+        <property name="tagRen_HLUpColor" value="#eaeaea" dataType="color"/>
+        <property name="tagRen_HLOverColor" value="#fafafa" dataType="color"/>
+        <property name="tagRen_HLDownColor" value="#b0b0b0" dataType="color"/>
+        <property name="tagRen_FillUpColor" value="#dadada" dataType="color"/>
+        <property name="tagRen_FillOverColor" value="#e5e5e5" dataType="color"/>
+        <property name="tagRen_FillDownColor" value="#b0b0b0" dataType="color"/>
+        <property name="tagRen_overlayAlpha" value="0.30" dataType="number"/>
+        <property name="tagRen_overlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="tagRen_statusOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="markerRen_shadowBlur" value="2" dataType="int"/>
+        <property name="markerRen_shadowAlpha" value="0.6" dataType="number"/>
+
+        <!-- RP Tag Renderers -->
+        <property name="rp_tagRen_cornerRadius" value="4" dataType="int"/>
+        <property name="rp_tagRen_HLUpColor" value="#eaf0f4" dataType="color"/>
+        <property name="rp_tagRen_HLOverColor" value="#fafcfd" dataType="color"/>
+        <property name="rp_tagRen_HLDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_tagRen_FillUpColor" value="#d4e0e8" dataType="color"/>
+        <property name="rp_tagRen_FillOverColor" value="#E0ECF5" dataType="color"/>
+        <property name="rp_tagRen_FillDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_tagRen_overlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_tagRen_overlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="rp_tagRen_textColor" value="#51768d" dataType="color"/>
+        <property name="rp_tagRen_statusOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_markerRen_shadowBlur" value="2" dataType="int"/>
+        <property name="rp_markerRen_shadowAlpha" value="0.60" dataType="number"/>
+
+
+        <!--    Right Panel renderer colors  -->
+        <property name="rp_rendBorderColor" value="#505050" dataType="color"/>
+        <property name="rp_rendFillUp" value="#a0a0a0" dataType="color"/>
+        <property name="rp_rendFillOver" value="#c0c0c0" dataType="color"/>
+        <property name="rp_rendFillDown" value="#d0d0d0" dataType="color"/>
+
+        <!-- The settings extension renderer -->
+        <property name="settingsRen_bgColorNormal" value="#dadada" dataType="color"/>
+        <property name="settingsRen_bgColorSelected" value="#eaeaea" dataType="color"/>
+        <property name="settingsRen_borderColor" value="#a0a0a0" dataType="color"/>
+
+
+
+        <!--  ****************************************  -->
+        <!--        ** RIGHT PANEL SPECIFIC **  -->
+        <!--  ****************************************  -->
+
+        <!--    the panel background color  -->
+        <property name="rp_bgFillColor" value="#dbe8f0" dataType="color"/>
+
+        <!--    the rule color  -->
+        <property name="rp_ruleColor" value="#a1c2d6" dataType="color"/>
+
+        <!--  the icon overlay  -->
+        <property name="rp_overlay" value="#ffffff" dataType="color"/>
+
+        <!--    the right panel shadow  -->
+        <property name="rp_shadowDistance" value="1" dataType="int"/>
+        <property name="rp_shadowBlurX" value="12" dataType="int"/>
+        <property name="rp_shadowBlurY" value="1" dataType="int"/>
+        <property name="rp_shadowAlpha" value=".25" dataType="number"/>
+
+        <property name="rp_textColor" value="#51768d" dataType="color"/>
+
+        <!--    Right Panel UI components Moat & border details  -->
+        <property name="rp_app_uiElementsBorderColor" value="#7B94A3" dataType="color"/>
+        <property name="rp_app_uiElementsMoatColor" value="#cfe0eb" dataType="color"/>
+
+        <!--    H/V Seperator  -->
+        <property name="rp_sepColors" value="#a1c2d6, #fafafa" dataType="array" arrayElementType="color"/>
+        <property name="rp_sepAlphas" value="1, 1" dataType="array" arrayElementType="number"/>
+
+        <!--    DisplayStateButton colors  -->
+        <property name="rp_objPropBtnBGColors" value="#7da2b9, #a1c2d6, #24526e" dataType="array" arrayElementType="color"/>
+        <property name="rp_objPropBtnShapeColors" value="#24526e, #51768d, #ffffff" dataType="array" arrayElementType="color"/>
+
+        <!--    Right Panel header  -->
+        <property name="rp_objPropHeaderTextShadowColor" value="#fafafa" dataType="color"/>
+        <property name="rp_objPropHeaderTextShadowAlpha" value="1" dataType="number"/>
+        <property name="rp_objPropHeaderTextShadowAngle" value="90" dataType="int"/>
+
+        <!--    Button operationType (in snap shot view.. the btn associate with actions)  -->
+        <property name="opBtn_normShadowDetails" value="#a0a0a0, 1, 3, 3" dataType="array" arrayElementType="color"/>
+        <property name="opBtn_downShadowDetails" value="#a0a0a0, 1, 1, 1" dataType="array" arrayElementType="color"/>
+        <property name="opBtn_HLColors" value="#f4f4f4, #ffffff, #ffffff" dataType="array" arrayElementType="color"/>
+        <property name="opBtn_Grad1Colors" value="#e8e8e8, #efefef, #d5d5d5" dataType="array" arrayElementType="color"/>
+        <property name="opBtn_Grad2Colors" value="#d9d9d9, #e2e2e2, #d5d5d5" dataType="array" arrayElementType="color"/>
+
+        <!--    The — data not found — label colors etc  -->
+        <property name="rp_noDataLabel_textColor" value="#9fc2d7" dataType="color"/>
+        <property name="rp_noDataLabel_shadowColor" value="#fcfcfc" dataType="color"/>
+        <property name="rp_noDataLabel_shadowAlpha" value="1" dataType="number"/>
+        <property name="rp_noDataLabel_shadowAngle" value="90" dataType="int"/>
+
+        <!--    scroller track  -->
+        <!--<property name="rp_scrollerTrackHighLiteColor" value="#7f7f7f" dataType="color"/>
+        <property name="rp_scrollerTrackFillColor" value="#2a2a2a" dataType="color"/>
+        <property name="rp_scrollerTrackShadowColor" value="#000000" dataType="color"/>
+        <property name="rp_scrollerTrackShadowAlpha" value="0.75" dataType="number"/>
+        <property name="rp_scrollerTrackShadowBlurX" value="6" dataType="int"/>
+        <property name="rp_scrollerTrackShadowBlurY" value="6" dataType="int"/>-->
+
+        <!--    scroller thumb  -->
+        <!--<property name="rp_scrollerThumbHighLiteUpColor" value="#5f5f5f" dataType="color"/>
+        <property name="rp_scrollerThumbHighLiteOverColor" value="#707070" dataType="color"/>
+        <property name="rp_scrollerThumbFillUpColor" value="#4b4b4b" dataType="color"/>
+        <property name="rp_scrollerThumbFillOverColor" value="#606060" dataType="color"/>
+        <property name="rp_scrollerThumbShadowColor" value="#000000" dataType="color"/>
+        <property name="rp_scrollerThumbShadowAlpha" value="0.40" dataType="number"/>
+        <property name="rp_scrollerThumbShadowBlurX" value="3" dataType="int"/>
+        <property name="rp_scrollerThumbShadowBlurY" value="2" dataType="int"/>-->
+
+        <!--    TextInput  -->
+        <property name="rp_textInputCornerRadius" value="2" dataType="int"/>
+        <property name="rp_textInputShadowAlpha" value="0.20" dataType="number"/>
+        <property name="rp_textInputShadowBlurX" value="3" dataType="int"/>
+        <property name="rp_textInputShadowBlurY" value="3" dataType="int"/>
+
+        <!--    Button  -->
+        <property name="rp_buttonMoatVisible" value="false" dataType="bool"/>
+        <property name="rp_buttonHighLiteUpColor" value="#eaf0f4" dataType="color"/>
+        <property name="rp_buttonHighLiteOverColor" value="#fafcfd" dataType="color"/>
+        <property name="rp_buttonHighLiteDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_buttonFillUpColor" value="#d4e0e8" dataType="color"/>
+        <property name="rp_buttonFillOverColor" value="#E0ECF5" dataType="color"/>
+        <property name="rp_buttonFillDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_buttonOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_buttonOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <property name="rp_buttonShadowColor" value="#000000" dataType="color"/>
+        <property name="rp_buttonShadowAlpha" value="0.40" dataType="number"/>
+        <property name="rp_buttonShadowBlurX" value="2" dataType="int"/>
+        <property name="rp_buttonShadowBlurY" value="2" dataType="int"/>
+
+        <!--    drop down list  -->
+        <property name="rp_dropDownListPopupBGColor" value="#c3d9e6" dataType="color"/>
+
+        <!--    drop down list scroller track  -->
+        <!--<property name="rp_ddListScrollerTrackHighLiteColor" value="#8aaac7" dataType="color"/>
+        <property name="rp_ddListScrollerTrackFillColor" value="#244562" dataType="color"/>
+        <property name="rp_ddListScrollerTrackShadowColor" value="#000000" dataType="color"/>
+        <property name="rp_ddListScrollerTrackShadowAlpha" value="0.30" dataType="number"/>
+        <property name="rp_ddListScrollerTrackShadowBlurX" value="6" dataType="int"/>
+        <property name="rp_ddListScrollerTrackShadowBlurY" value="6" dataType="int"/>-->
+
+        <!--    drop down list scroller thumb  -->
+        <!--<property name="rp_ddListScrollerThumbHighLiteUpColor" value="#8aaac7" dataType="color"/>
+        <property name="rp_ddListScrollerThumbHighLiteOverColor" value="#81c7da" dataType="color"/>
+        <property name="rp_ddListScrollerThumbFillUpColor" value="#417BAF" dataType="color"/>
+        <property name="rp_ddListScrollerThumbFillOverColor" value="#59A8EE" dataType="color"/>
+        <property name="rp_ddListScrollerThumbShadowColor" value="#000000" dataType="color"/>
+        <property name="rp_ddListScrollerThumbShadowAlpha" value="0.30" dataType="number"/>
+        <property name="rp_ddListScrollerThumbShadowBlurX" value="3" dataType="int"/>
+        <property name="rp_ddListScrollerThumbShadowBlurY" value="2" dataType="int"/>-->
+
+        <!--    drop down list and combobox renderer  -->
+        <property name="rp_comboxBoxRendererBGOverColor" value="#b9d4e9" dataType="color"/>
+        <property name="rp_comboxBoxRendererBGSelectedColor" value="#93bddc" dataType="color"/>
+        <property name="rp_comboBoxRendererTextUpColor" value="#51768d" dataType="color"/>
+        <property name="rp_comboBoxRendererTextOverColor" value="#1f2e37" dataType="color"/>
+        <property name="rp_comboBoxRendererTextSelectedColor" value="#1f2e37" dataType="color"/>
+
+        <!--    radio button  -->
+        <!--<property name="rp_radioButtonBorderUpColor" value="#404040" dataType="color"/>
+        <property name="rp_radioButtonBorderOverColor" value="#4e4e4e" dataType="color"/>
+        <property name="rp_radioButtonBorderSelectedColor" value="#4e4e4e" dataType="color"/>
+        <property name="rp_radioButtonSelectionColor" value="#e0e0e0" dataType="color"/>-->
+
+        <!--    title window / pop-up  -->
+        <!--<property name="rp_popUpCornerRadius" value="4" dataType="int"/>
+        <property name="rp_popUpBackgroundColor" value="#333333" dataType="color"/>
+        <property name="rp_popUpOuterBorderColor" value="#000000" dataType="color"/>
+        <property name="rp_popUpOuterBorderAlpha" value="0.85" dataType="number"/>
+        <property name="rp_popUpInnerBorderColor" value="#ffffff" dataType="color"/>
+        <property name="rp_popUpInnerBorderAlpha" value="0.20" dataType="number"/>
+        <property name="rp_titleWindowCloseBtnBGColors" value="#808080, #c0c0c0, #ffffff" dataType="array" arrayElementType="color"/>
+        <property name="rp_titleWindowCloseBtnShapeColors" value="#333333, #333333, #333333" dataType="array" arrayElementType="color"/>-->
+
+        <!--    H/V Sliders  -->
+        <!--<property name="rp_sliderTrackFillColors" value="#2b2b2b, #4d4d4d" dataType="array" arrayElementType="color"/>
+        <property name="rp_sliderThumbFillColors" value="#606060, #404040" dataType="array" arrayElementType="color"/>
+        <property name="rp_sliderThumbFillOverColors" value="#676767, #4f4f4f" dataType="array" arrayElementType="color"/>-->
+
+        <!--    progress bar  -->
+        <!--<property name="rp_progressBarTrackBorderColor" value="#5e5e5e" dataType="color"/>
+        <property name="rp_progressBarTrackMoatColor" value="#000000" dataType="color"/>
+        <property name="rp_progressBarTrackMoatVisible" value="true" dataType="bool"/>
+        <property name="rp_progressBarColors" value="#7dbaef, #1e85e2" dataType="array" arrayElementType="color"/>
+        <property name="rp_progressBarIndeterminateColors" value="#C9EEF2, #B4D5D8" dataType="array" arrayElementType="color"/>
+        <property name="rp_progressBarIndeterminateAlphas" value="0.85, 0.85" dataType="array" arrayElementType="number"/>-->
+
+        <!--    Button bar / default grey  -->
+        <property name="rp_bBar_subtleShadowColor" value="#fafafa" dataType="color"/>
+        <property name="rp_bBar_bgColor" value="#c3d9e6" dataType="color"/>
+        <property name="rp_bBar_shadowColor" value="#000000" dataType="color"/>
+        <property name="rp_bBar_shadowBlurX" value="3" dataType="int"/>
+        <property name="rp_bBar_shadowBlurY" value="3" dataType="int"/>
+        <property name="rp_bBar_shadowAlpha" value="0.70" dataType="number"/>
+        <property name="rp_bBar_patternAlpha" value="0.1" dataType="number"/>
+        <property name="rp_bBar_selectionHLColor" value="#b7d1e1" dataType="color"/>
+        <property name="rp_bBar_selectionFillColor" value="#87b2cd" dataType="color"/>
+        <property name="rp_bBar_selectionOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_bBar_selectionOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <!-- Other bbar props -->
+        <property name="rp_bBar_normalTextColor" value="#6890a9" dataType="color"/>
+        <property name="rp_bBar_normalTextShadowAlpha" value="0.50" dataType="number"/>
+        <property name="rp_bBar_normalTextShadowColor" value="#f0f0f0" dataType="color"/>
+        <property name="rp_bBar_normalTextShadowAngle" value="90" dataType="int"/>
+        <property name="rp_bBar_selTextColor" value="#ffffff" dataType="color"/>
+        <property name="rp_bBar_selTextShadowAlpha" value="0.60" dataType="number"/>
+        <property name="rp_bBar_selTextShadowColor" value="#253742" dataType="color"/>
+        <property name="rp_bBar_selTextShadowAngle" value="270" dataType="int"/>
+
+        <!--    ButtonBar Boolean true Btn  -->
+        <property name="rp_bbBool_onBtnHLColor" value="#b2dec2" dataType="color"/>
+        <property name="rp_bbBool_onBtnFillColor" value="#82ca9c" dataType="color"/>
+        <property name="rp_bbBool_onBtnOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_bbBool_onBtnOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+
+        <!--    Clear type button colors  -->
+        <property name="rp_clrBtnBorderColor" value="#7B94A3" dataType="color"/>
+        <property name="rp_clrBtnHighLiteUpColor" value="#eaf0f4" dataType="color"/>
+        <property name="rp_clrBtnHighLiteOverColor" value="#fafcfd" dataType="color"/>
+        <property name="rp_clrBtnHighLiteDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_clrBtnFillUpColor" value="#d4e0e8" dataType="color"/>
+        <property name="rp_clrBtnFillOverColor" value="#E0ECF5" dataType="color"/>
+        <property name="rp_clrBtnFillDownColor" value="#b3c8d6" dataType="color"/>
+        <property name="rp_clrBtnOverlayAlpha" value="0.15" dataType="number"/>
+        <property name="rp_clrBtnOverlayColors" value="#ffffff, #000000" dataType="array" arrayElementType="color"/>
+        <!--    the shadow here applies to only text and icon  -->
+        <property name="rp_clrBtnShadowColor" value="#f0f0f0" dataType="color"/>
+        <property name="rp_clrBtnShadowAlpha" value="0.80" dataType="number"/>
+        <property name="rp_clrBtnShadowAngle" value="90" dataType="int"/>
+
+        <!--    Drop down open btn alt.  -->
+        <property name="rp_ddAlt_cornerRadius" value="4" dataType="number"/>
+        <property name="rp_ddAlt_subtleShadowColor" value="#fafafa" dataType="color"/>
+        <property name="rp_ddAlt_borderColor" value="#a1c2d6" dataType="color"/>
+        <property name="rp_ddAlt_HLUpColor" value="#f0f0f0" dataType="color"/>
+        <property name="rp_ddAlt_HLOverColor" value="#fafafa" dataType="color"/>
+        <property name="rp_ddAlt_HLDownColor" value="#abc9dc" dataType="color"/>
+        <property name="rp_ddAlt_FillUpColor" value="#b7d1e1" dataType="color"/>
+        <property name="rp_ddAlt_FillOverColor" value="#cfe0eb" dataType="color"/>
+        <property name="rp_ddAlt_FillDownColor" value="#abc9dc" dataType="color"/>
+        <property name="rp_ddAlt_overlayAlpha" value="0.25" dataType="number"/>
+        <property name="rp_ddAlt_overlay1Color" value="#ffffff" dataType="color"/>
+        <property name="rp_ddAlt_overlay2Color" value="#a0a0a0" dataType="color"/>
+
+        <!--    Status colors  -->
+        <property name="rp_statusColor_Warn" value="#cfa46c" dataType="color"/>
+        <property name="rp_statusColor_Error" value="#f8696e" dataType="color"/>
+        <property name="rp_statusColor_OK" value="#82ca9c" dataType="color"/>
+
+
+        <!-- Photo Frame -->
+        <property name="rp_photoFrame_bgColor" value="#93bbd2" dataType="color"/>
+        <property name="rp_photoFrame_ringColor" value="#dbe8f0" dataType="color"/> <!-- Should be the same as the rp_bgFillColor for best results -->
+        <property name="rp_photoFrame_shadowAlpha" value="0.5" dataType="number"/>
+        <property name="rp_photoFrame_shadowBlur" value="2" dataType="int"/>
+
+
+
+        <!--    App Specific  -->
+
+
+
+        <!--    Builder App  -->
+        <property name="build_headerPatternAlpha" value="0.1" dataType="number"/>
+
+
+        <!-- DVR Box -->
+        <property name="dvrBox_borderColor" value="#b0b0b0" dataType="color"/>
+        <property name="dvrBox_hiLiteColor" value="#ffffff" dataType="color"/>
+        <property name="dvrBox_fillColor" value="#f0f0f0" dataType="color"/>
+        <property name="dvrBox_sliderTrackFill" value="#e0e0e0" dataType="color"/>
+        <property name="dvrBox_scrubberColors" value="#6E7790, #373737" dataType="array" arrayElementType="color"/>
+        <property name="dvrBox_scrubberShadowBX" value="1" dataType="int"/>
+        <property name="dvrBox_scrubberShadowBY" value="1" dataType="int"/>
+        <property name="dvrBox_scrubberShadowAlpha" value="0.4" dataType="number"/>
+        <property name="dvrBox_scrubberShadowColor" value="#000000" dataType="color"/>
+
+
+
+        <!-- Global Equip/Nav Tree Colors -->
+        <property name="equipTreeBubble_borderColor" value="#a0a0a0" dataType="color"/>
+        <property name="equipTreeBubble_textColor" value="#373737" dataType="color"/>
+        <property name="equipTreeBubble_notAckAlarmBGColor" value="#F2AAAA" dataType="color"/>
+        <property name="equipTreeBubble_totalAlarmBGColor" value="#9DDAF2" dataType="color"/>
+        <property name="equipTreeBubble_manualBGColor" value="#CEB1F2" dataType="color"/>
+
+
+
+
+
+        <!--    bLine UI Elements  -->
+
+
+
+        <!--    OperandSelector  -->
+        <!--<property name="operSel_fillColor" value="#606060" dataType="color"/>
+        <property name="operSel_overColor" value="#c0c0c0" dataType="color"/>
+        <property name="operSel_fillColorAlt" value="#404040" dataType="color"/>
+        <property name="operSel_overColorAlt" value="#c0c0c0" dataType="color"/>-->
+        <property name="bLine_operSelChromeColor" value="#cacaca" dataType="color"/>
+
+        <!--<property name="operSel_renUpColor" value="#333333" dataType="color"/>
+        <property name="operSel_renOverColor" value="#2b2b2b" dataType="color"/>
+        <property name="opeSel_renSelColor" value="#1e1e1e" dataType="color"/>-->
+
+
+        <!--    component drag and sel colors  -->
+        <property name="bLine_selColor" value="#3489B2" dataType="color"/> <!-- try matching the theme color here -->
+        <property name="bLine_dragColor" value="#43B234" dataType="color"/>
+        <!--<property name="bLine_actionBtnChromeColor" value="#e0e0e0" dataType="color"/>-->
+
+        <property name="bLine_compShadowColor" value="#000000" dataType="color"/>
+        <property name="bLine_compShadowAlpha" value="0.7" dataType="number"/>
+        <property name="bLine_compShadowBlurX" value="6" dataType="int"/>
+        <property name="bLine_compShadowBlurY" value="6" dataType="int"/>
+
+        <!--    settings btn  -->
+        <property name="bLine_settingsBtnBGColors" value="#e0e0e0, #c0c0c0, #a0a0a0" dataType="array" arrayElementType="color"/>
+        <property name="bLine_settingsBtnShapeColors" value="#373737, #373737, #fafafa" dataType="array" arrayElementType="color"/>
+
+        <!--    id btn colors  -->
+        <property name="bLine_idBtnBGOverAndDownColors" value="#d0d0d0, #a0a0a0" dataType="array" arrayElementType="color"/>
+
+        <!--    all btns  -->
+        <property name="bLine_btnOverlayColors" value="#ffffff, #2b2b2b" dataType="array" arrayElementType="color"/>
+        <property name="bLine_btnOverlayAlpha" value="0.40" dataType="number"/>
+        <property name="bLine_blockTextColor" value="#1e1e1e" dataType="color"/>
+
+        <!--    FInList  -->
+        <property name="finList_dropIndBGColor" value="#B2AE34" dataType="color"/>
+        <property name="finList_dropIndMoatColor" value="#333333" dataType="color"/>
+
+        <!--    Function Arg Control Skin  -->
+        <property name="bLine_funArgHLColor" value="#eaeaea" dataType="color"/>
+        <property name="bLine_funArgFillColor" value="#c0c0c0" dataType="color"/>
+        <property name="bLine_funArgRmBtnBGColors" value="#a0a0a0, #DB4444, #C13C3C" dataType="array" arrayElementType="color"/>
+        <property name="bLine_funArgRmBtnShapeColors" value="#373737, #ffffff, #f0f0f0" dataType="array" arrayElementType="color"/>
+
+        <!--    Constant Renderer  -->
+        <property name="bLine_constHLColor" value="#808080" dataType="color"/>
+        <property name="bLine_constFillColor" value="#404040" dataType="color"/>
+
+        <!--    Block Container  -->
+        <property name="bLine_containerCornerRadius" value="4" dataType="int"/>
+        <property name="bLine_containerHeaderHLColor" value="#e0e0e0" dataType="color"/>
+        <property name="bLine_containerHeaderUnderlineColor" value="#a0a0a0" dataType="color"/>
+        <property name="bLine_containerHeaderFillColor" value="#b0b0b0" dataType="color"/>
+        <property name="bLine_containerOverlayAlpha" value="0.25" dataType="number"/>
+
+
+        <!--    Routine Renderer  -->
+        <property name="routineRen_bgColor" value="#fafafa" dataType="color"/> <!-- Tyr to match this with the app_bgAlt2 -->
+        <property name="routineRen_settingsBtnBGColors" value="#a0a0a0, #d0d0d0, #3489B2" dataType="array" arrayElementType="color"/>
+        <property name="routineRen_settingsBtnShapeColors" value="#ffffff, #373737, #373737" dataType="array" arrayElementType="color"/>
+        <property name="routineRen_conditionBGColor" value="#e0e0e0" dataType="color"/> <!-- use the app_bgAlt -->
+        <property name="routineRen_noDataTextColor" value="#b0b0b0" dataType="color"/>
+        <property name="routineRen_noDataShadowAngle" value="90" dataType="int"/>
+        <property name="routineRen_noDataShadowAlpha" value="1" dataType="number"/>
+        <property name="routineRen_noDataShadowColor" value="#ffffff" dataType="color"/>
+
+
+        <!--    If Container  -->
+        <property name="bLine_ifSettingsBGColors" value="#b4b597, #E1D978, #948F4F" dataType="array" arrayElementType="color"/>
+        <property name="bLine_ifSettingsShapeColors" value="#373737, #373737, #fafafa" dataType="array" arrayElementType="color"/>
+        <property name="bLine_ifOverlayAlpha" value="0.35" dataType="number"/>
+        <property name="bLine_ifOverlayColors" value="#B9BF00, #7F7C1D" dataType="array" arrayElementType="color"/>
+
+        <!--    conditional control  -->
+        <property name="bLine_condBgColors" value="#5ebf77, #3f7f4f" dataType="array" arrayElementType="color"/>
+        <property name="bLine_condHLColors" value="#5EBF77, #78F297, #fafafa" dataType="array" arrayElementType="color"/>
+        <property name="bLine_condFillColors" value="#3F7F4F, #65CB7F, #fafafa" dataType="array" arrayElementType="color"/>
+
+        <!--    Set block  -->
+        <property name="bLine_setBGColor" value="#3488B2" dataType="color"/>
+        <property name="bLine_setAltBGColors" value="#e0e0e0, #b0b0b0" dataType="array" arrayElementType="color"/>
+
+        <!--    comment renderer  -->
+        <!--<property name="bLine_commentBGColor" value="#2b2b2b" dataType="color"/>-->
+        <property name="bLine_commentTextColor" value="#a0a0a0" dataType="color"/>
+
+        <!--    email renderer  -->
+        <property name="bLine_emailSeperatorColors" value="#c0c0c0, #fbfbfb" dataType="array" arrayElementType="color"/>
+
+        <!--    and or or  -->
+        <property name="bLine_andOrIconColor" value="#1e1e1e" dataType="color"/>
+
+
+
+
+        <!--  ****************************************  -->
+        <!--            ** OTHER COLORS **              -->
+        <!--  ****************************************  -->
+
+
+
+        <!-- Note Priorities -->
+        <property name="NOTE_PRIORITY_LOW" value="#aacfe1" dataType="color"/>
+        <property name="NOTE_PRIORITY_NORMAL" value="#373737" dataType="color"/> <!-- try matching this with the text color -->
+        <property name="NOTE_PRIORITY_HIGH" value="#f8a853" dataType="color"/>
+        <property name="NOTE_PRIORITY_VERY_HIGH" value="#f85a52" dataType="color"/>
+
+        <!-- Note Status -->
+        <property name="NOTE_STATUS_OPEN" value="#d4cd71" dataType="color"/>
+        <property name="NOTE_STATUS_NEW" value="#dfa8a8" dataType="color"/>
+        <property name="NOTE_STATUS_CLOSED" value="#93c393" dataType="color"/>
+
+
+
+    </properties>
+
+</theme>

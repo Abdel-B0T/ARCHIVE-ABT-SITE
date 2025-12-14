@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MetaInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SchemaVersion="01.00">
+  <DmData>
+    <ConfigId>AbtDevice</ConfigId>
+    <Name>AS_30</Name>
+    <Description>A_HC-01_4.16_HQ</Description>
+  </DmData>
+  <UserData>
+    <Key>TEMPLATEREVISION</Key>
+    <Value>1</Value>
+  </UserData>
+</MetaInfo>

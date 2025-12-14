@@ -1,0 +1,110 @@
+# header:  SkySpark Log File
+# date:    2024-07-08
+# tz:      Berlin
+# format:  CSV 1.0
+# cols:    time, level, category, msg, errTrace
+17:13:00,info,sys,### Daily Operations Boot [2.1.15] ###,""
+17:13:02,info,sys,SysEnv reloaded [1725ms],""
+17:13:03,info,FINGraphicsService,Refreshing FIN Components,""
+17:13:03,info,FINGraphicsService,Found 4 components in fin5AmchartsViewExt,""
+17:13:03,info,FINGraphicsService,Found 24 components in fin5BaseViewExt,""
+17:13:03,info,FINGraphicsService,Found 44 components in fin5CentralPlant2DViewExt,""
+17:13:03,info,FINGraphicsService,Found 0 components in fin5CentralPlantViewExt,""
+17:13:03,info,Perf-Startup,2024-07-08T17:13:03.538+02:00 -- Created with level: silent,""
+17:13:03,info,Perf-Integration,2024-07-08T17:13:03.542+02:00 -- Created with level: silent,""
+17:13:03,info,FINGraphicsService,Found 20 components in fin5HtmlViewExt,""
+17:13:03,info,FINGraphicsService,Found 134 components in fin5HvacViewExt,""
+17:13:03,info,FINGraphicsService,Found 2 components in fin5JustGageViewExt,""
+17:13:03,info,FINGraphicsService,Found 2 components in fin5StackRactiveViewExt,""
+17:13:03,info,FINGraphicsService,Found 258 components in siemens2DExt,""
+17:13:03,info,FINGraphicsService,Found 91 components in siemens2DPlusExt,""
+17:13:03,info,FINGraphicsService,Found 0 components in siemensExt,""
+17:13:03,info,FINGraphicsService,Found 36 components in siemensQMXExt,""
+17:13:03,info,OmFileMod,Web Interface (/om) is hosted from C:\Users\WIN10-PRO-X64\AppData\Local\Siemens\ABT12WebContent\WPC_2.0.29018420\om,""
+17:13:04,info,BaDatabaseUpgrader,Checking for database updates after 2.1.18...,""
+17:13:04,info,web,http started on port 51902,""
+17:13:04,info,BaTemplateImporter,...importing graphics templates,""
+17:13:04,info,BaTemplateImporter,...done importing templates,""
+17:13:04,info,ClientServices,...connected to server (6.0.0) at localhost:51903 via http,""
+17:13:04,info,DeviceServices,Starting...,""
+17:13:04,info,DeviceServices,Local device updated: AS_31 [PXM30.E],""
+17:13:04,info,DeviceServices,...started,""
+17:13:04,info,COVServices,Starting...,""
+17:13:04,info,COVServices,...started,""
+17:13:04,info,CacheServices,Starting...,""
+17:13:04,info,CacheServices,...started,""
+17:13:04,info,AlarmServices,Starting...,""
+17:13:04,info,AlarmRepoServices,Starting...,""
+17:13:04,info,AlarmRepoServices,...started,""
+17:13:05,info,CacheServices,Cache hierarchy starting...,""
+17:13:05,info,CacheServices,...cache hierarchy succeeded,""
+17:13:05,info,PollServerEvents,REDISCOVER received,""
+17:13:05,info,ProcessDiscover,"[onStart] discover() returned:
+	devInst: 30, devType: SIE_SYSTEM_ONE_H7, dbRev: 999, cacheState: null",""
+17:13:05,info,DeviceServices,[removeUnassignedDevices] removing 0 devices,""
+17:13:09,info,SuppressionProcessor,Starting...,""
+17:13:09,info,SuppressionProcessor,...started,""
+17:13:09,info,BaAlarmHistory,Starting...,""
+17:13:09,info,BaAlarmHistory,Alarm history limit:  10000 records,""
+17:13:09,info,BaAlarmHistory,...started,""
+17:13:09,info,BaAlarmRouting,Starting...,""
+17:13:09,info,BaAlarmRouting,...started,""
+17:13:09,info,AlarmServices,...started,""
+17:14:13,warn,BaLib,[baCompact] Can't compact during server startup processing,""
+17:14:13,err,BaLib,Error executing baSafeExecute,"proj::EvalErr: Func failed: colToList(Grid grid,Obj col); args: (GbGrid,Str)
+  haystack::UnknownNameErr: id [plantMenuFuncs.trio:1215]
+  proj::FanSysFunc.call (SysFunc.fan:105)
+  proj::Fn.callLazy (Fn.fan:55)
+  proj::Call.eval (Call.fan:38)
+  proj::Assign.doEval (Operators.fan:237)
+  proj::BinaryOp.eval (Operators.fan:55)
+  proj::Block.eval (Block.fan:32)
+  fan.sys.List.each (List.java:588)
+  proj::Block.eval (Block.fan:32)
+  proj::If.eval (Operators.fan:213)
+  proj::Block.eval (Block.fan:32)
+  fan.sys.List.each (List.java:588)
+  proj::Block.eval (Block.fan:32)
+  proj::Fn.doCall (Fn.fan:88)
+  proj::Context.doCall (Context.fan:508)
+  proj::Fn.call (Fn.fan:78)
+  proj::Fn.callLazy (Fn.fan:55)
+  proj::Call.eval (Call.fan:38)
+  proj::Context.evalExpr (Context.fan:300)
+  baCoreExt::RepoManagementImpl.safeExecute (RepoManagementImpl.fan:223)
+  baExt::BaLib.baSafeExecute (BaLib.fan:1862)
+  java.lang.reflect.Method.invoke (Unknown)
+  fan.sys.Method.invoke (Method.java:559)
+  fan.sys.Method$MethodFunc.callList (Method.java:198)
+  fan.sys.Method.callList (Method.java:138)
+  proj::FanSysFunc.doCall (SysFunc.fan:112)
+  14 More...
+Cause:
+  haystack::UnknownNameErr: id
+    haystack::GbGrid.col (GridBuilder.fan:258)
+    haystack::Grid$.toCol (Grid.fan:625)
+    haystack::Grid$.toCol (Grid.fan)
+    haystack::GbGrid.toCol (GridBuilder.fan:239)
+    haystack::Grid$.colToList (Grid.fan:204)
+    haystack::GbGrid.colToList (GridBuilder.fan:239)
+    proj::SysLib.colToList (SysLib.fan:2058)
+    java.lang.reflect.Method.invoke (Unknown)
+    fan.sys.Method.invoke (Method.java:559)
+    fan.sys.Method$MethodFunc.callList (Method.java:198)
+    fan.sys.Method.callList (Method.java:138)
+    proj::FanSysFunc.doCall (SysFunc.fan:112)
+    proj::Context.doCall (Context.fan:508)
+    proj::FanSysFunc.call (SysFunc.fan:101)
+    proj::Fn.callLazy (Fn.fan:55)
+    proj::Call.eval (Call.fan:38)
+    proj::Assign.doEval (Operators.fan:237)
+    proj::BinaryOp.eval (Operators.fan:55)
+    proj::Block.eval (Block.fan:32)
+    fan.sys.List.each (List.java:588)
+    proj::Block.eval (Block.fan:32)
+    proj::If.eval (Operators.fan:213)
+    proj::Block.eval (Block.fan:32)
+    fan.sys.List.each (List.java:588)
+    proj::Block.eval (Block.fan:32)
+    30 More...
+"

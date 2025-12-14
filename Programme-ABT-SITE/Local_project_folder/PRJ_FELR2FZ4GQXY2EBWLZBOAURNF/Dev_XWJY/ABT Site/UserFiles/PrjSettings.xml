@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Settings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ContentVersion="01.00" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <ProjectSettings>
+    <BuildingNaming ChartNameSeparator="@" />
+    <IPNetwork DhcpSupport="true" StartIpAddress="0.0.0.0" EndIpAddress="0.0.0.0" SubnetMask="255.255.255.0" Password="E~s^^" />
+    <BACnet StartBACnetNameIndex="1" EndBACnetNameIndex="10" StartBACnetDeviceNumber="1" EndBACnetDeviceNumber="10" UdpPort="47808" />
+    <ObjectNaming HierarchyObjectName="R_1" ApplicationFunctionName="AF_1" CommandControlName="CmdCtl_1" GroupMemberName="GrpMbr_1" GroupMasterName="GrpMst_1" HierarchyObjectDescription="Room" ApplicationFunctionDescription="Application function" CommandControlDescription="Command control" GroupMemberDescription="Group member" GroupMasterDescription="Group master" />
+    <ParallelWorking KeepAliasNames="false" />
+    <IoModules Frequency="1" PollingTimeout="100" EnableAutoAddressing="true" StartAddress="1" BIPrefferedModule="TXM1.8D" MIPrefferedModule="TXM1.8D" AOPrefferedModule="TXM1.8U" BOPrefferedModule="TXM1.6R" BlsInPrefferedModule="TXM1.8D" LgtInPrefferedModule="TXM1.8D" TXM1Point8D="0" TXM1Point16D="1" TXM1Point8U="2" TXM1Point6R="3" TXM1Point6RL="4" TXM1Point8T="5" TXM1Point8RB="6" />
+    <Licenses Channelprotection="NoChannelProtection" />
+    <PEOperationMonitoring />
+    <NStepConfiguration />
+  </ProjectSettings>
+</Settings>

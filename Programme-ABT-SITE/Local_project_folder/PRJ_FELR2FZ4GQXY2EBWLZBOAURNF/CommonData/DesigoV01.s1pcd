@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PreConfigurationDefinitionFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Desigo" MajorVersion="1" MinorVersion="0" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/ABT/PreConfig/">
+  <PreConfigurationDefinition>
+    <Element Alternative="Ahu21x">
+      <Element Alternative="HCcl*">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="Hcl">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="Erc">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="DmpMx">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+    </Element>
+    <Element Alternative="Ahu22x">
+      <Element Alternative="HCcl*">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="Hcl">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="Erc">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+      <Element Name="DmpMx">
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+    </Element>
+    <Element Alternative="Ahu23x">
+      <Element Name="ReHcl">
+        <Delete Option="FrPrt" />
+        <Delete Option="Disable heating at high outside temperature" />
+        <Delete Option="Support for purge" />
+        <Delete Option="Disable temperature control in case of dehumidification" />
+      </Element>
+    </Element>
+    <Element Alternative="Pu27">
+      <Element Name="VsdBy">
+        <Delete Option="Follow VSD-bypass state from partner aggregate" />
+      </Element>
+    </Element>
+    <Element Alternative="Pu29">
+      <Element Name="VsdBy">
+        <Delete Option="Follow VSD-bypass state from partner aggregate" />
+      </Element>
+    </Element>
+    <Element Alternative="Erc25">
+      <Delete Option="Efcy" />
+      <Element Name="FrPrt">
+        <Delete Option="FrPrtCtrW" />
+      </Element>
+    </Element>
+    <Element Alternative="FanGrp24">
+      <Element Name="Fan1">
+        <Delete Option="MntnSwi" />
+      </Element>
+      <Element Name="Fan2">
+        <Delete Option="MntnSwi" />
+      </Element>
+    </Element>
+    <Element Alternative="Vnt21x">
+      <Element Name="PltOpMod">
+        <Delete Option="NgtC" />
+        <Delete Option="Room temperature sustainable operation" />
+      </Element>
+    </Element>
+    <Element Alternative="HGen23x">
+      <Element Name="Bo">
+        <Delete Option="Setpoint shift with external signal for operating mode &quot;Fixed&quot;" />
+      </Element>
+      <Element Name="HExg">
+        <Delete Option="Setpoint shift with external signal for operating mode &quot;Fixed&quot;" />
+      </Element>
+    </Element>
+  </PreConfigurationDefinition>
+</PreConfigurationDefinitionFile>

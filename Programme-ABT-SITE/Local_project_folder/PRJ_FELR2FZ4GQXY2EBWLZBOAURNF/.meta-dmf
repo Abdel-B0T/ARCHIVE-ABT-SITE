@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MetaInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SchemaVersion="01.00">
+  <DmData>
+    <ConfigId>CustomerProject</ConfigId>
+    <Name>Projet HVAC LFRAH &amp; IQBAL</Name>
+    <Description>Admin.123</Description>
+  </DmData>
+  <UserData>
+    <Key>ID</Key>
+    <Value>PRJ_FELR2FZ4GQXY2EBWLZBOAURNF</Value>
+  </UserData>
+  <UserData>
+    <Key>VER</Key>
+    <Value>1050ABT V6.0</Value>
+  </UserData>
+  <UserData>
+    <Key>Location</Key>
+    <Value />
+  </UserData>
+</MetaInfo>

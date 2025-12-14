@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XRF xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/ XRF_NdSetUp_v01.11.xsd" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="BASTUP" DocName="NetworkNodeConfiguration" DocDescription="Network node configuration" />
+    <Created SourceID="ABT (Automation Building Tool)" Timestamp="2024-05-27T09:33:20.6103769Z" />
+    <Modified SourceID="ABT (Automation Building Tool)" Timestamp="2024-05-27T09:38:35.4001225Z" />
+  </DocHeader>
+  <NodeConfig ContentVersion="01.00" ModelNam="PXM40.E" SerNr="">
+    <BaDev InstID="32" ObjNam="AS_32" PIDRef="bp1">
+      <DevInfo Locat="B_01" Des="A_HC-01_4.16_HQ-PXM40.E" EquipmentId="32" />
+      <BaPar MaxAPDU="1476" APDUTout="3000" Retries="3" SegSupp="0" SegTout="2000" MaxWind="4" MaxSegAcc="32" MaxSegSend="0" TsmPool="150" />
+    </BaDev>
+    <BaNw NwKind="0">
+      <BaPortList MaxPorts="1">
+        <IPport PID="bp1" NwRef="nw1" NwNb="0" UdpPort="47808" BcastUdpPort="47874" />
+      </BaPortList>
+    </BaNw>
+    <NwItf>
+      <Lan NwID="nw1" Type="IPv4" IpAddr="192.168.1.32" NetMask="255.255.255.0" GtWay="0.0.0.0" IfMode="1" />
+    </NwItf>
+    <ITNode HostName="AS32" Domain="">
+      <DNSSrv Addr="0.0.0.0" />
+      <DNSSrv Addr="0.0.0.0" />
+      <WebSrv Port="80" />
+      <SSL Port="443" SSLMode="1" />
+    </ITNode>
+    <TimeSet Tz="27" />
+  </NodeConfig>
+</XRF>

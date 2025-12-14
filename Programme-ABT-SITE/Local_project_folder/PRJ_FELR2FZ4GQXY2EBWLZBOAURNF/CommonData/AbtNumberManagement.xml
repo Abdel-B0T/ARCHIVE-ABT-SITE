@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NumberMgt xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sibt.com/Industry/BuildingTechnologies/SystemOne/01.00/domain/ABT">
+  <DocHeader HeaderVersion="01.00">
+    <DocDesc DocContentType="NumberMgt" DocName="AbtNumberManagement.xml" DocDescription="ABT Number Management; RoomId(-1), CenFnct(-2), Groups(-3), Device(-4)" />
+    <Created SourceID="ABT" Timestamp="2015-03-05T14:49:30.6199445Z" />
+    <Modified SourceID="ABT" Timestamp="2015-03-05T14:49:30.6199445Z" CalcHashValue="tbd" />
+  </DocHeader>
+  <Content ContentVersion="01.00">
+    <NumberRange Category="-1" MinNumber="1" MaxNumber="200" LotSize="200" />
+    <NumberRange Category="-2" MinNumber="1" MaxNumber="200" LotSize="200" />
+    <ProjectNumberRange Category="-3" MinNumber="1" MaxNumber="100000" />
+    <ProjectNumberRange Category="-4" MinNumber="1" MaxNumber="100000" />
+  </Content>
+</NumberMgt>
