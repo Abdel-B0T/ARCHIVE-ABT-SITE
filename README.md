@@ -55,4 +55,6 @@ Le rapport PDF reprend :
 
 ## Contact
 - LFRAH Abdelrahman  
+    HE304830@students.ephec.be
 - IQBAL Adil
+    HE305031@students.ephec.be
